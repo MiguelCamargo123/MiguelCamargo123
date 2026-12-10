@@ -1,17 +1,17 @@
 # Hi, I'm Miguel Camargo 👋
 
-> 13-year-old developer from Maringá, Brazil 🇧🇷 — building real projects and improving every day.
+> 13-year-old student from Brazil 🇧🇷 — passionate about programming, mathematics, physics, and engineering.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 8th grade student with a serious passion for programming
-- 🐍 Currently mastering **Python + OOP** — building CLI apps with real-world logic
-- 🌐 Learning **React** on the frontend, heading towards full stack with **Django + React + TypeScript**
-- 🧮 Competitor in **OBMEP** (Brazilian Math Olympiad)
-- ⚛️ Fascinated by **quantum physics** and **mathematics**
-- 🎯 Long-term goal: **MIT**
+- 🎓 8th grade student passionate about learning and building things.
+- 🐍 Currently focused on **Python**, developing projects and strengthening my programming fundamentals.
+- ⚙️ Interested in **mechanical engineering**, especially designing, building, and understanding how things work.
+- 🧮 Interested in mathematics and competitive problem-solving.
+- 🏅 OBMEP (Brazilian Mathematics Olympiad) participant.
+- 🚀 Long-term goal: **ITA** (Instituto Tecnológico de Aeronáutica).
 
 ---
 
@@ -20,14 +20,13 @@
 **Currently using:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Learning next:**
+**Exploring:**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ---
 
@@ -35,10 +34,10 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 📚 [Books](https://github.com/MiguelCamargo123/Books) | CLI Library Management System with OOP, JSON persistence and lending rules | Python |
-| 🏦 [bankAccount](https://github.com/MiguelCamargo123/bankAccount) | Bank account simulator with encapsulation, transaction history and balance validation | Python |
-| 🧠 [OBMEP Quiz](#) | Quiz app with OBMEP questions, random selection by difficulty level | Python |
-| 🌐 [LandingPage-ToDoList](https://github.com/MiguelCamargo123/LandingPage-ToDoList) | Simple landing page for a to-do list application built with HTML and CSS | HTML/CSS |
+| 📚 [Books](https://github.com/MiguelCamargo123/Books) | CLI Library Management System with OOP and JSON persistence | Python |
+| 🏦 [bankAccount](https://github.com/MiguelCamargo123/bankAccount) | Bank account simulator with transaction history and balance validation | Python |
+| 🧠 [pyquiz](https://github.com/MiguelCamargo123/pyquiz) | Python quiz application | Python |
+| 🌐 [LandingPage-ToDoList](https://github.com/MiguelCamargo123/LandingPage-ToDoList) | Landing page for a to-do list application | HTML/CSS |
 
 ---
 
@@ -52,4 +51,4 @@
 
 ---
 
-*"Programming student building projects and improving every day."*
+*"Always learning, building, and exploring new ideas."*
